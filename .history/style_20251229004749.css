@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f1f3f6;
+}
+
+/* TOP */
+.top-notice {
+  background: #4c1d95;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
+
+/* HEADER */
+.header {
+  background: #1f2933;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 28px;
+  color: #22d3ee;
+  font-weight: bold;
+}
+
+.search-area {
+  display: flex;
+  width: 45%;
+}
+
+.search-area input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+}
+
+.search-area button {
+  padding: 10px 20px;
+  background: #22d3ee;
+  border: none;
+  cursor: pointer;
+}
+
+.header-links span {
+  color: white;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+/* LAYOUT */
+.layout {
+  display: flex;
+  padding: 20px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 230px;
+  background: white;
+  padding: 15px;
+}
+
+.sidebar ul li {
+  list-style: none;
+  padding: 8px 0;
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+  margin-left: 20px;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(to right, #4c1d95, #22d3ee);
+  color: white;
+  padding: 60px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* SECTIONS */
+.section {
+  margin-bottom: 30px;
+}
+
+.section h2 {
+  margin-bottom: 10px;
+}
+
+/* PRODUCTS */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.product {
+  background: white;
+  padding: 10px;
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+}
+
+.product button {
+  margin-top: 8px;
+  background: #4c1d95;
+  color: white;
+  border: none;
+  padding: 8px;
+  width: 100%;
+}
+
+/* BRANDS */
+.brands {
+  background: white;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.brand-logos {
+  display: flex;
+  justify-content: space-around;
+  font-weight: bold;
+}
+
+/* NEWSLETTER */
+.newsletter {
+  background: #1f2933;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+.newsletter input {
+  padding: 10px;
+  width: 250px;
+  margin: 10px 0;
+}
+
+/* FOOTER */
+.footer {
+  background: #111827;
+  color: white;
+  padding: 30px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
